@@ -12,11 +12,6 @@
       "matchPackagePrefixes": ["org.hibernate:", "org.hibernate.orm:"],
       "allowedVersions": "< 4.0",
       "description": "Pinned to Hibernate 3.2.x. Later majors require Spring 5+, Jakarta EE, or Java 17+."
-    },
-    {
-      "matchPackageNames": ["org.codehaus.plexus:plexus-archiver"],
-      "allowedVersions": "< 4.10.0",
-      "description": "plexus-archiver 4.10+ requires a newer commons-io (BoundedInputStream.builder()) than the one bundled with maven-war-plugin 3.4.0 (pinned by uportal-portlet-parent). Revisit once the parent bumps maven-war-plugin to 3.5.x+."
     }
   ]
 }
