@@ -12,6 +12,11 @@
       "matchPackagePrefixes": ["org.hibernate:", "org.hibernate.orm:"],
       "allowedVersions": "< 4.0",
       "description": "Pinned to Hibernate 3.2.x. Later majors require Spring 5+, Jakarta EE, or Java 17+."
+    },
+    {
+      "matchPackageNames": ["org.hibernate:hibernate"],
+      "enabled": false,
+      "description": "Hold at 3.2.7.ga. From 3.3 on, org.hibernate:hibernate is a POM-only aggregator with no JAR on Maven Central (3.3.2.GA fails with 'Could not find artifact org.hibernate:hibernate:jar:3.3.2.GA'); the code moved to hibernate-core and other artifacts. Moving past 3.2.7.ga means changing the dependency, not bumping the version."
     }
   ]
 }
