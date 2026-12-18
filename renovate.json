@@ -17,6 +17,11 @@
       "matchPackageNames": ["org.hibernate:hibernate"],
       "enabled": false,
       "description": "Hold at 3.2.7.ga. From 3.3 on, org.hibernate:hibernate is a POM-only aggregator with no JAR on Maven Central (3.3.2.GA fails with 'Could not find artifact org.hibernate:hibernate:jar:3.3.2.GA'); the code moved to hibernate-core and other artifacts. Moving past 3.2.7.ga means changing the dependency, not bumping the version."
+    },
+    {
+      "matchPackageNames": ["org.apache.poi:poi"],
+      "allowedVersions": "< 6.0",
+      "description": "POI 6 is compiled for Java 17 (class version 61). This portlet targets Java 11; stay on POI 5.x until it moves to Java 17."
     }
   ]
 }
